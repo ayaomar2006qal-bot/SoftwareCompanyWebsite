@@ -742,3 +742,21 @@ select:focus-visible {
     padding: 16px;
   }
 }
+
+/* Legal page text visibility fix */
+.legal-panel {
+  background: #ffffff !important;
+  color: #222222 !important;
+}
+
+.legal-panel h2,
+.legal-panel h3,
+.legal-panel p,
+.legal-panel li {
+  color: #222222 !important;
+}
+
+#privacy-tab,
+#terms-tab {
+  color: #222222 !important;
+}
